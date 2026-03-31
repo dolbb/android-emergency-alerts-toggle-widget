@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="#111827"
+    android:padding="32dp">
+
+    <ImageView
+        android:id="@+id/status_icon"
+        android:layout_width="72dp"
+        android:layout_height="72dp"
+        android:src="@drawable/ic_alert_on"
+        android:contentDescription="@string/widget_icon_desc" />
+
+    <TextView
+        android:id="@+id/status_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:textColor="#FFFFFF"
+        android:textSize="20sp"
+        android:fontFamily="sans-serif-medium"
+        android:text="@string/status_on" />
+
+    <!-- Shown when accessibility service is not enabled -->
+    <LinearLayout
+        android:id="@+id/setup_card"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:orientation="vertical"
+        android:background="#1E2640"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textColor="#FCD34D"
+            android:textSize="15sp"
+            android:fontFamily="sans-serif-medium"
+            android:text="@string/setup_title" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:textColor="#D1D5DB"
+            android:textSize="13sp"
+            android:lineSpacingMultiplier="1.4"
+            android:text="@string/setup_body" />
+
+        <Button
+            android:id="@+id/btn_enable_accessibility"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="@string/btn_enable_accessibility"
+            android:backgroundTint="#FF8C00"
+            android:textColor="#FFFFFF" />
+
+    </LinearLayout>
+
+    <!-- Shown when accessibility service is enabled -->
+    <Button
+        android:id="@+id/btn_open_alerts_settings"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="36dp"
+        android:text="@string/btn_verify"
+        android:backgroundTint="#1C2331"
+        android:textColor="#FF8C00"
+        android:visibility="gone" />
+
+</LinearLayout>

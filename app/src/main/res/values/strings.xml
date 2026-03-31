@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Emergency Alerts Widget</string>
+    <string name="widget_description">One-tap toggle for Wireless Emergency Alerts</string>
+    <string name="widget_icon_desc">Emergency alert status icon</string>
+
+    <string name="status_on">ALERTS ON</string>
+    <string name="status_off">SILENCED</string>
+
+    <string name="accessibility_service_description">Lets the Emergency Alerts Widget automatically toggle switches in the Emergency Alert Settings screen. No data is read or transmitted.</string>
+
+    <string name="setup_title">One-time setup required</string>
+    <string name="setup_body">Enable the accessibility service so the widget can toggle alerts with one tap.</string>
+    <string name="btn_enable_accessibility">Enable Accessibility Service</string>
+    <string name="btn_verify">Open Emergency Alert Settings</string>
+</resources>

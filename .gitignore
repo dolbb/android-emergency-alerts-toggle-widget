@@ -1,0 +1,35 @@
+# Local machine config
+local.properties
+*.properties.local
+gradle.properties
+
+# Android Studio / IntelliJ
+.idea/
+*.iml
+.DS_Store
+
+# Build output
+build/
+app/build/
+.gradle/
+out/
+
+# Generated / signed APKs and bundles
+*.apk
+*.aab
+*.ap_
+
+# Signing keys and keystores
+*.jks
+*.keystore
+*.p12
+*.pfx
+keystore.properties
+
+# Crash / profiling snapshots
+*.hprof
+captures/
+
+# Test results
+app/src/androidTest/
+app/src/test/
